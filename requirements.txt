@@ -1,0 +1,7 @@
+google_api_python_client==2.190.0
+gspread==6.2.1
+gspread_dataframe==4.0.0
+pandas==3.0.1
+protobuf==7.34.0
+selenium==4.41.0
+webdriver_manager==4.0.2
