@@ -2,7 +2,7 @@
 Webscraping real time traffic data from Google Maps using Selenium and Google APIs for automation.
 
 ## Links
-Contact Ateneo Innovation
+Contact Ateneo Innovation Center's administrators for access to the Spreadsheet and Drive links.
 
 ## Features
 * **Origin** - SMDC Blue Residences
